@@ -1,0 +1,32 @@
+{
+  "name": "physicore-sdk",
+  "version": "1.0.0",
+  "description": "Real-time physics simulation engine for industrial training simulators - rigid body, soft body, fluid dynamics, mobile optimized, Unity/Unreal/WebGL export",
+  "keywords": ["physics", "simulation", "engine", "rigid-body", "fluid-dynamics", "industrial", "training", "unity", "unreal", "webgl", "codexxa"],
+  "homepage": "https://codexxa.in/simulator-development",
+  "bugs": {"url": "https://github.com/Codexxa-Business-Solution/physicore-sdk/issues", "email": "contact@codexxa.in"},
+  "license": "MIT",
+  "author": {"name": "Codexxa Business Solutions Pvt Ltd", "email": "contact@codexxa.in", "url": "https://codexxa.in"},
+  "main": "src/physicore/__init__.py",
+  "python_requires": ">=3.10",
+  "install_requires": [
+    "numpy>=1.26.0",
+    "pydantic>=2.5.0",
+    "pybullet>=3.2.0",
+    "scipy>=1.11.0"
+  ],
+  "extras_require": {
+    "gpu": ["torch>=2.0.0"],
+    "unity": ["pyyaml>=6.0"],
+    "unreal": ["pyyaml>=6.0"],
+    "all": ["pybullet>=3.2.0", "scipy>=1.11.0", "torch>=2.0.0"]
+  },
+  "repository": {"type": "git", "url": "https://github.com/Codexxa-Business-Solution/physicore-sdk"},
+  "classifiers": [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.10",
+    "Topic :: Scientific/Engineering :: Physics"
+  ]
+}
